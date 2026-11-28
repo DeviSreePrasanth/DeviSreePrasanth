@@ -35,8 +35,10 @@
 
 <table width="100%">
   <tr>
-    <td width="70" align="center"><img src="assets/icons/sprout.svg" width="40" alt="" /></td>
-    <td>
+    <td width="40%" align="center">
+      <a href="https://farm-connect-rouge.vercel.app/"><img src="farm.png" width="400" alt="FarmDirect screenshot" /></a>
+    </td>
+    <td width="60%">
       <h4><a href="https://farm-connect-rouge.vercel.app/">FarmDirect</a></h4>
       An end-to-end platform enabling farmers to sell fresh produce directly to consumers, eliminating middlemen to ensure fair pricing and transparency. Includes user authentication, product listings, and order management.
       <br/><br/>
@@ -49,8 +51,10 @@
     </td>
   </tr>
   <tr>
-    <td width="70" align="center"><img src="assets/icons/wrench.svg" width="40" alt="" /></td>
-    <td>
+    <td width="40%" align="center">
+      <a href="https://swiftserve1.vercel.app/"><img src="swiftserve.png" width="400" alt="SwiftServe screenshot" /></a>
+    </td>
+    <td width="60%">
       <h4><a href="https://swiftserve1.vercel.app/">SwiftServe</a></h4>
       An online marketplace for booking home services such as plumbing, cleaning, and repairs. Features real-time booking, vendor dashboards, and dynamic status updates, all wrapped in a sleek UI built with Tailwind CSS.
       <br/><br/>
@@ -65,8 +69,10 @@
     </td>
   </tr>
   <tr>
-    <td width="70" align="center"><img src="assets/icons/clapperboard.svg" width="40" alt="" /></td>
-    <td>
+    <td width="40%" align="center">
+      <a href="https://movie-omega-five.vercel.app/"><img src="movie.png" width="400" alt="Online Movie Ticket Booking screenshot" /></a>
+    </td>
+    <td width="60%">
       <h4><a href="https://movie-omega-five.vercel.app/">Online Movie Ticket Booking</a></h4>
       A modern, responsive web app for browsing movies, checking schedules, and booking tickets. Offers a user-friendly UI with filtering by genre or theater and a smooth checkout experience, all styled with Tailwind CSS.
       <br/><br/>
